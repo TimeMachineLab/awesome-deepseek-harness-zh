@@ -40,113 +40,113 @@ dsh plugin --profile web remove 插件包名
 收录标准：开源、与 dsh 明确相关、近两个月内有更新（教程资料不限）。**不收录**破甲 / 越狱、逆向接口、来源不明的「免 Key 免费模型」、借用他人订阅账号的插件。想推荐插件？见 [贡献指南](../CONTRIBUTING.md)。
 
 <!-- BEGIN:projects -->
-> 星数和更新时间截至 2026-11-16，每周自动刷新。
+> 星数和更新时间截至 2026-11-23，每周自动刷新。
 
 ### 桌面端与启动器
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 社区最火的 dsh 桌面端，把插件生态做成桌面应用 | 36.1k | 2026-11-16 |
-| [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) | DSHDesktop：另一款主流 dsh 桌面版 | 19.3k | 2026-11-16 |
-| [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | Tauri 桌面版，安装包约 8 MB，免配环境、预置插件 | 3.6k | 2026-11-16 |
-| [yyh-001/DSH-X](https://github.com/yyh-001/DSH-X) | 轻量启动器：多实例、版本、插件、整合包、MCP 与技能管理 | 782 | 2026-11-15 |
-| [lencx/Minke](https://github.com/lencx/Minke) | DeepSeek Harness 桌面客户端 | 701 | 2026-10-18 |
+| [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 社区最火的 dsh 桌面端，把插件生态做成桌面应用 | 36.7k | 2026-11-23 |
+| [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) | DSHDesktop：另一款主流 dsh 桌面版 | 20.9k | 2026-11-23 |
+| [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | Tauri 桌面版，安装包约 8 MB，免配环境、预置插件 | 3.7k | 2026-11-23 |
+| [yyh-001/DSH-X](https://github.com/yyh-001/DSH-X) | 轻量启动器：多实例、版本、插件、整合包、MCP 与技能管理 | 784 | 2026-11-23 |
+| [lencx/Minke](https://github.com/lencx/Minke) | DeepSeek Harness 桌面客户端 | 702 | 2026-11-21 |
 
 ### 手机与远程访问
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [DSH-APP/DSHA](https://github.com/DSH-APP/DSHA) | 免 Root、免 Termux，在安卓手机上运行 dsh | 3.5k | 2026-11-14 |
-| [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | P2P 优先、端到端加密的多端远程访问 | 3.0k | 2026-11-16 |
-| [shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | 电脑上跑 dsh web，手机扫码同步访问（局域网 + 公网） | 3.0k | 2026-11-15 |
-| [saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) | 安卓 App + 安全远程访问插件 | 865 | 2026-11-16 |
-| [Clarklevis1995/dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile) | 原生 iOS 客户端 | 794 | 2026-11-16 |
+| [DSH-APP/DSHA](https://github.com/DSH-APP/DSHA) | 免 Root、免 Termux，在安卓手机上运行 dsh | 3.7k | 2026-11-14 |
+| [liguobao/ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | P2P 优先、端到端加密的多端远程访问 | 3.6k | 2026-11-23 |
+| [shaobeichen/dsh-pocket](https://github.com/shaobeichen/dsh-pocket) | 电脑上跑 dsh web，手机扫码同步访问（局域网 + 公网） | 3.1k | 2026-11-22 |
+| [saya-ch/dsh-mobile](https://github.com/saya-ch/dsh-mobile) | 安卓 App + 安全远程访问插件 | 913 | 2026-11-23 |
+| [Clarklevis1995/dsh-mobile](https://github.com/Clarklevis1995/dsh-mobile) | 原生 iOS 客户端 | 831 | 2026-11-22 |
 
 ### 插件市场与发现
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | dsh 可视化插件市场：浏览、搜索、一键安装 | 12.6k | 2026-11-16 |
-| [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | dsh Web 插件聚合生态，通过创意工坊分发 | 10.4k | 2026-11-16 |
-| [AdamPlatin123/dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 持续追踪 dsh 插件生态的雷达 | 1.5k | 2026-11-16 |
-| [LivXue/dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop) | 每日刷新的 dsh 插件商店 | 665 | 2026-11-15 |
+| [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) | dsh 可视化插件市场：浏览、搜索、一键安装 | 13.3k | 2026-11-22 |
+| [zhu1090093659/dsh-web](https://github.com/zhu1090093659/dsh-web) | dsh Web 插件聚合生态，通过创意工坊分发 | 10.6k | 2026-11-22 |
+| [AdamPlatin123/dsh-plugin-radar](https://github.com/AdamPlatin123/dsh-plugin-radar) | 持续追踪 dsh 插件生态的雷达 | 1.5k | 2026-11-23 |
+| [LivXue/dsh-plugin-shop](https://github.com/LivXue/dsh-plugin-shop) | 每日刷新的 dsh 插件商店 | 667 | 2026-11-23 |
 
 ### 界面与交互
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 高性能终端界面（TUI）插件 | 7.8k | 2026-11-16 |
-| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 可扩展侧边栏：文件编辑、终端、侧边对话、Git、子代理 | 5.2k | 2026-11-15 |
-| [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 在回复里渲染可交互的 UI 组件 | 1.0k | 2026-11-15 |
-| [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | 面向项目的 Agent 工作台 | 875 | 2026-10-31 |
-| [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) | 可视化、非线性的对话工作区 | 721 | 2026-11-04 |
+| [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 高性能终端界面（TUI）插件 | 8.1k | 2026-11-23 |
+| [omdsh-dev/DSH-better-sidebar](https://github.com/omdsh-dev/DSH-better-sidebar) | 可扩展侧边栏：文件编辑、终端、侧边对话、Git、子代理 | 5.3k | 2026-11-21 |
+| [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 在回复里渲染可交互的 UI 组件 | 1.0k | 2026-11-22 |
+| [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | 面向项目的 Agent 工作台 | 893 | 2026-11-19 |
+| [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) | 可视化、非线性的对话工作区 | 746 | 2026-11-22 |
 
 ### 上下文、记忆与省 Token
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) | 底层操作工具集，减少 Token 消耗和任务耗时 | 5.9k | 2026-11-15 |
-| [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 上下文洞察与管理，带上下文仪表盘 | 5.2k | 2026-11-16 |
-| [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 可组合、基于视图的上下文来源 | 1.0k | 2026-11-15 |
-| [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | 跨会话长期记忆 + 后台自我进化 | 829 | 2026-10-29 |
-| [adoresever/graph-memory](https://github.com/adoresever/graph-memory) | 知识图谱记忆插件（同时支持 OpenClaw） | 675 | 2026-10-01 |
+| [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops) | 底层操作工具集，减少 Token 消耗和任务耗时 | 6.0k | 2026-11-22 |
+| [bowenliang123/dsh-context](https://github.com/bowenliang123/dsh-context) | 上下文洞察与管理，带上下文仪表盘 | 5.4k | 2026-11-23 |
+| [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 可组合、基于视图的上下文来源 | 1.1k | 2026-11-23 |
+| [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | 跨会话长期记忆 + 后台自我进化 | 885 | 2026-10-29 |
+| [adoresever/graph-memory](https://github.com/adoresever/graph-memory) | 知识图谱记忆插件（同时支持 OpenClaw） | 680 | 2026-10-01 |
 
 ### 联网搜索与视觉（给纯文本模型加眼睛）
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [liustack/modlens](https://github.com/liustack/modlens) | dsh 视觉插件，让纯文本模型也能看图 | 5.0k | 2026-11-15 |
-| [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 视觉路由：为纯文本模型接入看图能力 | 1.3k | 2026-11-16 |
-| [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | 基于 DuckDuckGo 的免费搜索提供方，无需 Key | 1.2k | 2026-11-15 |
-| [liustack/modsearch](https://github.com/liustack/modsearch) | 免费联网搜索插件，免注册、无需 API Key | 990 | 2026-11-15 |
-| [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) | 视觉工具箱：粘贴图片识别、多图问答、截图还原前端 | 946 | 2026-11-13 |
-| [anysearch-team/anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) | AnySearch 搜索提供方与高级搜索工具 | 698 | 2026-10-10 |
+| [liustack/modlens](https://github.com/liustack/modlens) | dsh 视觉插件，让纯文本模型也能看图 | 5.1k | 2026-11-15 |
+| [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) | 基于 DuckDuckGo 的免费搜索提供方，无需 Key | 1.6k | 2026-11-22 |
+| [ysr666/dsh-vision-router](https://github.com/ysr666/dsh-vision-router) | 视觉路由：为纯文本模型接入看图能力 | 1.3k | 2026-11-23 |
+| [liustack/modsearch](https://github.com/liustack/modsearch) | 免费联网搜索插件，免注册、无需 API Key | 1.0k | 2026-11-15 |
+| [Anionex/dsh-vision-toolkit](https://github.com/Anionex/dsh-vision-toolkit) | 视觉工具箱：粘贴图片识别、多图问答、截图还原前端 | 950 | 2026-11-21 |
+| [anysearch-team/anysearch-dsh](https://github.com/anysearch-team/anysearch-dsh) | AnySearch 搜索提供方与高级搜索工具 | 707 | 2026-10-10 |
 
 ### 多 Agent 与自动化
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [Fei2411/DeepSeek-Bot](https://github.com/Fei2411/DeepSeek-Bot) | 长期运行的机器人团队，支持 bot 间消息 | 8.0k | 2026-11-16 |
+| [Fei2411/DeepSeek-Bot](https://github.com/Fei2411/DeepSeek-Bot) | 长期运行的机器人团队，支持 bot 间消息 | 8.7k | 2026-11-23 |
 | [xiaobright/dsh-anchored-standard](https://github.com/xiaobright/dsh-anchored-standard) | 两阶段预设：最小化启动，再加载完整工具 | 3.7k | 2026-10-21 |
 | [chuspeeism/dashi-taskboard](https://github.com/chuspeeism/dashi-taskboard) | 可嵌入的任务面板（支持 Codex 与 dsh） | 3.5k | 2026-11-13 |
-| [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | Agent Teams：多个 Agent 组队分工、并行协作 | 3.0k | 2026-11-13 |
-| [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | Chrome 侧边栏扩展，让 dsh 操作你的浏览器 | 1.1k | 2026-11-15 |
+| [NanmiCoder/dsh-agent-teams](https://github.com/NanmiCoder/dsh-agent-teams) | Agent Teams：多个 Agent 组队分工、并行协作 | 3.1k | 2026-11-18 |
+| [omdsh-dev/dsh-browser](https://github.com/omdsh-dev/dsh-browser) | Chrome 侧边栏扩展，让 dsh 操作你的浏览器 | 1.1k | 2026-11-22 |
 
 ### 消息与办公
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | 把飞书、微信、钉钉、企业微信、QQ、Telegram 等机器人接入 dsh | 3.6k | 2026-11-07 |
-| [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | 可编辑的设计系统与 PPT 工作室 | 1.8k | 2026-11-16 |
-| [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) | 给 dsh 一个真正的办公环境（Univer 表格 / 文档） | 725 | 2026-11-16 |
-| [1692775560/dsh-Mimir-Academic-research](https://github.com/1692775560/dsh-Mimir-Academic-research) | 科研工作台：LaTeX、arXiv、实验追踪、GPU 任务 | 567 | 2026-11-04 |
+| [xmanrui/dsh-im](https://github.com/xmanrui/dsh-im) | 把飞书、微信、钉钉、企业微信、QQ、Telegram 等机器人接入 dsh | 3.8k | 2026-11-21 |
+| [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design) | 可编辑的设计系统与 PPT 工作室 | 2.0k | 2026-11-23 |
+| [dream-num/dsh-univer-office](https://github.com/dream-num/dsh-univer-office) | 给 dsh 一个真正的办公环境（Univer 表格 / 文档） | 748 | 2026-11-23 |
+| [1692775560/dsh-Mimir-Academic-research](https://github.com/1692775560/dsh-Mimir-Academic-research) | 科研工作台：LaTeX、arXiv、实验追踪、GPU 任务 | 571 | 2026-11-21 |
 
 ### 创作
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | 直连 Blender，让 AI 驱动 3D 建模 | 2.1k | 2026-11-12 |
-| [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | 对话内生成和编辑图像，内置 500+ 提示词，支持 ComfyUI | 1.6k | 2026-11-16 |
-| [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | 每天替你刷 B 站、读字幕、写日报 | 1.4k | 2026-11-12 |
-| [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) | 小说创作插件，含 90 个写作工具 | 963 | 2026-11-15 |
-| [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 网文、短剧、游戏、视频解说四个创作工作台 | 753 | 2026-11-16 |
+| [sixtysevenlf/dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | 直连 Blender，让 AI 驱动 3D 建模 | 2.2k | 2026-11-18 |
+| [shanliuling/dsh-image-gen](https://github.com/shanliuling/dsh-image-gen) | 对话内生成和编辑图像，内置 500+ 提示词，支持 ComfyUI | 1.7k | 2026-11-23 |
+| [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | 每天替你刷 B 站、读字幕、写日报 | 1.5k | 2026-11-12 |
+| [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) | 小说创作插件，含 90 个写作工具 | 1.0k | 2026-11-20 |
+| [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 网文、短剧、游戏、视频解说四个创作工作台 | 818 | 2026-11-22 |
 
 ### 费用与用量
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | 界面右下角的小鲸鱼，帮你盯 DeepSeek 账户余额 | 7.3k | 2026-10-11 |
-| [xiufengsun/TokenTracker](https://github.com/xiufengsun/TokenTracker) | 本地统计 31 种 AI 编程工具的 Token 和费用 | 2.2k | 2026-11-16 |
-| [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | 按会话、按模型统计 dsh 的花费和 Token | 706 | 2026-11-16 |
+| [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | 界面右下角的小鲸鱼，帮你盯 DeepSeek 账户余额 | 7.4k | 2026-10-11 |
+| [xiufengsun/TokenTracker](https://github.com/xiufengsun/TokenTracker) | 本地统计 31 种 AI 编程工具的 Token 和费用 | 2.3k | 2026-11-22 |
+| [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | 按会话、按模型统计 dsh 的花费和 Token | 746 | 2026-11-22 |
 
 ### 皮肤与趣味
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 把 Wallpaper Engine 壁纸搬进 dsh 网页界面 | 7.1k | 2026-11-16 |
-| [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | 一行命令装好的桌面宠物 | 6.3k | 2026-11-15 |
-| [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | 鲸鱼娘系列皮肤 | 3.1k | 2026-11-15 |
-| [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 类酒馆文字游戏 Agent，兼容 SillyTavern 人物卡 | 1.6k | 2026-11-16 |
+| [elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine) | 把 Wallpaper Engine 壁纸搬进 dsh 网页界面 | 7.9k | 2026-11-23 |
+| [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | 一行命令装好的桌面宠物 | 6.6k | 2026-11-17 |
+| [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | 鲸鱼娘系列皮肤 | 3.1k | 2026-11-23 |
+| [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 类酒馆文字游戏 Agent，兼容 SillyTavern 人物卡 | 1.7k | 2026-11-23 |
 <!-- END:projects -->
 
 ## 写自己的插件
