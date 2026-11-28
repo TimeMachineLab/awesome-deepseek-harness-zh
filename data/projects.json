@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-28",
  "sections": [
   {
    "file": "docs/plugins.md",
@@ -154,6 +154,13 @@
      "desc": "面向项目的 Agent 工作台",
      "stars": 893,
      "pushed": "2026-11-19",
+     "archived": false
+    },
+    {
+     "repo": "byteuser1977/ColaMD-themes",
+     "desc": "给 DSH 的 Markdown 主题工具：输入框旁选 69 套 ColaMD 契约主题（12 套内置），按主题就地渲染 .md，文稿导出 A4 PDF / Word、11 种版式的 16:9 幻灯片导出 PDF / PPTX，导出与页面同源 CSS",
+     "stars": 1,
+     "pushed": "2026-11-28",
      "archived": false
     }
    ]
