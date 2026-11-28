@@ -40,7 +40,7 @@ dsh plugin --profile web remove 插件包名
 收录标准：开源、与 dsh 明确相关、近两个月内有更新（教程资料不限）。**不收录**破甲 / 越狱、逆向接口、来源不明的「免 Key 免费模型」、借用他人订阅账号的插件。想推荐插件？见 [贡献指南](../CONTRIBUTING.md)。
 
 <!-- BEGIN:projects -->
-> 星数和更新时间截至 2026-11-23，每周自动刷新。
+> 星数和更新时间截至 2026-11-28，每周自动刷新。
 
 ### 桌面端与启动器
 
@@ -80,6 +80,7 @@ dsh plugin --profile web remove 插件包名
 | [omdsh-dev/dsh-genui](https://github.com/omdsh-dev/dsh-genui) | 在回复里渲染可交互的 UI 组件 | 1.0k | 2026-11-22 |
 | [Aisland-SJL/dsh-worktable](https://github.com/Aisland-SJL/dsh-worktable) | 面向项目的 Agent 工作台 | 893 | 2026-11-19 |
 | [liangmianya/dsh-synapse](https://github.com/liangmianya/dsh-synapse) | 可视化、非线性的对话工作区 | 746 | 2026-11-22 |
+| [byteuser1977/ColaMD-themes](https://github.com/byteuser1977/ColaMD-themes) | 给 DSH 的 Markdown 主题工具：输入框旁选 69 套 ColaMD 契约主题（12 套内置），按主题就地渲染 .md，文稿导出 A4 PDF / Word、11 种版式的 16:9 幻灯片导出 PDF / PPTX，导出与页面同源 CSS | 1 | 2026-11-28 |
 
 ### 上下文、记忆与省 Token
 
