@@ -90,6 +90,7 @@ dsh plugin --profile web remove 插件包名
 | [omdsh-dev/dsh-mnemon](https://github.com/omdsh-dev/dsh-mnemon) | 可组合、基于视图的上下文来源 | 1.2k | 2026-11-30 |
 | [csyangwen/dsh-memory-evolve](https://github.com/csyangwen/dsh-memory-evolve) | 跨会话长期记忆 + 后台自我进化 | 927 | 2026-10-29 |
 | [adoresever/graph-memory](https://github.com/adoresever/graph-memory) | 知识图谱记忆插件（同时支持 OpenClaw） | 681 | 2026-10-01 |
+| [one-dragon/dsh-rules-manager](https://github.com/one-dragon/dsh-rules-manager) | 规则按需注入：扫描 CodeBuddy / Cursor / Claude Code 的规则文件，判定每条规则常驻、按需还是停用，只把索引放进上下文，正文由 read_rules 工具按需读取（实测常驻 943 token，全量则 9,934） | 0 | 2026-12-01 |
 
 ### 联网搜索与视觉（给纯文本模型加眼睛）
 
