@@ -421,6 +421,13 @@
      "stars": 1884,
      "pushed": "2026-12-07",
      "archived": false
+    },
+    {
+     "repo": "ShawnRen57/dsh-whale-trail",
+     "desc": "鲸迹：使用 Harness 收集 91 枚成就徽章，解锁 160 种水族生物，用鱼缸金币装饰新对话页的像素水族馆。[v3.0.0 安装包](https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v3.0.0/dsh-whale-trail-3.0.0.tgz)",
+     "stars": 4,
+     "pushed": "2026-12-04",
+     "archived": false
     }
    ]
   },

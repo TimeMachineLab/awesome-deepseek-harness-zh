@@ -147,6 +147,7 @@ dsh plugin --profile web remove 插件包名
 | [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | 一行命令装好的桌面宠物 | 7.1k | 2026-12-07 |
 | [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | 鲸鱼娘系列皮肤 | 3.2k | 2026-12-01 |
 | [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 类酒馆文字游戏 Agent，兼容 SillyTavern 人物卡 | 1.9k | 2026-12-07 |
+| [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) | 鲸迹：使用 Harness 收集 91 枚成就徽章，解锁 160 种水族生物，用鱼缸金币装饰新对话页的像素水族馆。[v3.0.0 安装包](https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v3.0.0/dsh-whale-trail-3.0.0.tgz) | 4 | 2026-12-04 |
 <!-- END:projects -->
 
 ## 写自己的插件
