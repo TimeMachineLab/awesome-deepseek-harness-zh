@@ -18,24 +18,24 @@
 ## 社区教程与列表
 
 <!-- BEGIN:projects -->
-> 星数和更新时间截至 2026-12-07，每周自动刷新。
+> 星数和更新时间截至 2026-12-14，每周自动刷新。
 
 ### 中文教程与资料
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [alchaincyf/deepseek-harness-orange-book](https://github.com/alchaincyf/deepseek-harness-orange-book) | 《DeepSeek Harness 橙皮书》：系统提示词、启动清单、实测日志，免费下载 | 1.5k | 2026-12-05 |
+| [alchaincyf/deepseek-harness-orange-book](https://github.com/alchaincyf/deepseek-harness-orange-book) | 《DeepSeek Harness 橙皮书》：系统提示词、启动清单、实测日志，免费下载 | 1.5k | 2026-12-08 |
 | [Electricitysheep/dsh-handbook](https://github.com/Electricitysheep/dsh-handbook) | 从 0 到 1 深度手册：安装、插件开发、性能调优、实测 | 1.1k | 2026-11-04 |
-| [ht426/deepseek-harness-tutorial](https://github.com/ht426/deepseek-harness-tutorial) | dsh 中文详细学习教程 | 345 | 2026-08-13 |
-| [pingfanfan/hello-dsh](https://github.com/pingfanfan/hello-dsh) | 零基础插件开发教程，含 22 个中文技能实例 | 112 | 2026-09-14 |
+| [ht426/deepseek-harness-tutorial](https://github.com/ht426/deepseek-harness-tutorial) | dsh 中文详细学习教程 | 350 | 2026-08-13 |
+| [pingfanfan/hello-dsh](https://github.com/pingfanfan/hello-dsh) | 零基础插件开发教程，含 22 个中文技能实例 | 111 | 2026-09-14 |
 
 ### 其他精选列表
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 最大的 dsh 插件精选列表（中英） | 26.3k | 2026-12-04 |
+| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 最大的 dsh 插件精选列表（中英） | 26.7k | 2026-12-13 |
 | [0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 英文生态大全，分类最细 | 1.4k | 2026-11-06 |
-| [libukai/awesome-deepseek-harness](https://github.com/libukai/awesome-deepseek-harness) | 中文生态列表 | 394 | 2026-09-12 |
+| [libukai/awesome-deepseek-harness](https://github.com/libukai/awesome-deepseek-harness) | 中文生态列表 | 399 | 2026-09-12 |
 <!-- END:projects -->
 
 ## 相关指南
