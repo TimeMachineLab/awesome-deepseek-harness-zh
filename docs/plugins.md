@@ -147,7 +147,7 @@ dsh plugin --profile web remove 插件包名
 | [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) | 一行命令装好的桌面宠物 | 7.2k | 2026-12-12 |
 | [Small-tailqwq/dsh-deep-whale](https://github.com/Small-tailqwq/dsh-deep-whale) | 鲸鱼娘系列皮肤 | 3.2k | 2026-12-14 |
 | [flizzywine/dsh-tavern](https://github.com/flizzywine/dsh-tavern) | 类酒馆文字游戏 Agent，兼容 SillyTavern 人物卡 | 2.0k | 2026-12-14 |
-| [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) | 用鲸迹「星海回游」收集 160 种水族生物，通过鲸鱼娘的随身船队查看 Agent 任务状态，再把本机使用统计做成年度航海护照。[v4.0.0 安装包](https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v4.0.0/dsh-whale-trail-4.0.0.tgz) | 4 | 2026-12-15 |
+| [ShawnRen57/dsh-whale-trail](https://github.com/ShawnRen57/dsh-whale-trail) | 用鲸迹「星海回游」收集 160 种水族生物，通过鲸鱼娘的随身船队查看 Agent 任务状态，再把本机使用统计做成年度航海护照。[v4.0.0 安装包](https://github.com/ShawnRen57/dsh-whale-trail/releases/download/v4.0.0/dsh-whale-trail-4.0.0.tgz) | 4 | 2026-12-17 |
 <!-- END:projects -->
 
 ## 写自己的插件
