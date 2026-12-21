@@ -138,6 +138,7 @@ dsh plugin --profile web remove 插件包名
 | [MeteorNOX/DeepSeek-Balance-Whale-Widget](https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget) | 界面右下角的小鲸鱼，帮你盯 DeepSeek 账户余额 | 7.7k | 2026-12-15 |
 | [xiufengsun/TokenTracker](https://github.com/xiufengsun/TokenTracker) | 本地统计 31 种 AI 编程工具的 Token 和费用 | 2.4k | 2026-12-21 |
 | [Han-1413141/dsh-cost-meter](https://github.com/Han-1413141/dsh-cost-meter) | 按会话、按模型统计 dsh 的花费和 Token | 867 | 2026-12-17 |
+| [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) | OpenAI/Anthropic 兼容多模型接入插件与 240+ 模型实时比价工具 | 0 | 2026-12-21 |
 
 ### 皮肤与趣味
 
