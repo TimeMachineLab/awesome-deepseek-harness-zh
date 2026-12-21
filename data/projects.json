@@ -387,6 +387,13 @@
      "stars": 2397,
      "pushed": "2026-12-21",
      "archived": false
+    },
+    {
+     "repo": "BullModel/dsh-plugin-bullmodel",
+     "desc": "OpenAI/Anthropic 兼容多模型接入插件与 240+ 模型实时比价工具",
+     "stars": 0,
+     "pushed": "2026-12-21",
+     "archived": false
     }
    ]
   },
