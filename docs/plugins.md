@@ -130,6 +130,7 @@ dsh plugin --profile web remove 插件包名
 | [c1overzz/dsh-bili-scroll](https://github.com/c1overzz/dsh-bili-scroll) | 每天替你刷 B 站、读字幕、写日报 | 1.5k | 2026-12-01 |
 | [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) | 小说创作插件，含 90 个写作工具 | 1.1k | 2026-12-25 |
 | [zenstory-ai/oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | 网文、短剧、游戏、视频解说四个创作工作台 | 958 | 2026-12-27 |
+| [beacon-ai-labs/dsh-explore](https://github.com/beacon-ai-labs/dsh-explore) | 在对话里搜 AI 作品，打开侧栏试玩 3D 场景，从支持改编的作品生成带出处的提示词草稿 | 80 | 2026-12-31 |
 
 ### 费用与用量
 

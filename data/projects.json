@@ -360,6 +360,13 @@
      "stars": 1536,
      "pushed": "2026-12-01",
      "archived": false
+    },
+    {
+     "repo": "beacon-ai-labs/dsh-explore",
+     "desc": "在对话里搜 AI 作品，打开侧栏试玩 3D 场景，从支持改编的作品生成带出处的提示词草稿",
+     "stars": 80,
+     "pushed": "2026-12-31",
+     "archived": false
     }
    ]
   },
