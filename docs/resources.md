@@ -18,7 +18,7 @@
 ## 社区教程与列表
 
 <!-- BEGIN:projects -->
-> 星数和更新时间截至 2026-12-28，每周自动刷新。
+> 星数和更新时间截至 2027-01-02，每周自动刷新。
 
 ### 中文教程与资料
 
@@ -33,8 +33,8 @@
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|--:|---|
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 最大的 dsh 插件精选列表（中英） | 27.2k | 2026-12-27 |
-| [0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 英文生态大全，分类最细 | 1.5k | 2026-12-21 |
+| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 最大的 dsh 插件精选列表（中英） | 27.4k | 2027-01-01 |
+| [0xsline/awesome-deepseek-harness](https://github.com/0xsline/awesome-deepseek-harness) | 英文生态大全，分类最细 | 1.5k | 2026-12-31 |
 | [libukai/awesome-deepseek-harness](https://github.com/libukai/awesome-deepseek-harness) | 中文生态列表 | 400 | 2026-09-12 |
 <!-- END:projects -->
 
